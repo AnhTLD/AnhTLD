@@ -2,9 +2,9 @@
 
 # Tran Le Duc Anh
 
-### AI research · model evaluation · reliable systems
+### AI research · representation learning · reliable systems
 
-I build research prototypes and production-minded tools for understanding, evaluating, and securing AI systems.
+I build research prototypes and practical software for learning representations, evaluating AI systems, and turning experiments into reproducible tools.
 
 <a href="https://github.com/AnhTLD">
   <img src="https://img.shields.io/badge/GitHub-AnhTLD-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
@@ -12,80 +12,71 @@ I build research prototypes and production-minded tools for understanding, evalu
 <a href="https://linkedin.com/in/tran-a-15b384204">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://github.com/d41sys?tab=repositories">
-  <img src="https://img.shields.io/badge/Research%20portfolio-d41sys-0f766e?style=flat-square&logo=github&logoColor=white" alt="Research portfolio" />
+<a href="https://github.com/AnhTLD/ducanh1a2b3c.github.io">
+  <img src="https://img.shields.io/badge/Personal%20site-AnhTLD-0f766e?style=flat-square&logo=github&logoColor=white" alt="Personal site" />
 </a>
 
 </div>
 
 ---
 
-## Research focus
+## Research interests
 
-- **Visual planning and VLM evaluation** — solver-verified tasks, executable plans, held-out generalisation, and tests that distinguish visual grounding from prompt shortcuts.
-- **Foundation-model systems** — small language models, training pipelines, RAG, agents, preference optimisation, and reproducible evaluation.
-- **Safety and security** — prompt-injection detection, streaming controls, auditability, and in-vehicle intrusion detection.
-- **Forecasting and energy systems** — time-series benchmarks, building energy management, optimisation, and decision support.
+- **Representation learning and planning** — latent prediction, calibrated geometry, uncertainty, and decision-making.
+- **AI systems** — multi-agent workflows, retrieval-augmented generation, and low-cost experimentation.
+- **Computer vision and signal learning** — image, spectrogram, bearing-fault, and sequence models.
+- **Reproducible research** — small, inspectable experiments with clear data and evaluation boundaries.
 
 ## Selected research work
 
-| Project | Contribution and scope |
+| Project | What is in the repository |
 | --- | --- |
-| 🔒 **PlanDx** | Private visual-planning benchmark for VLMs. It measures complete executable plans across multiple rule systems, continuation quality, image dependence, and held-out generalisation. |
-| [**BasicTS**](https://github.com/d41sys/BasicTS) | Fair and scalable time-series forecasting benchmark and toolkit. [IEEE artifact](https://ieeexplore.ieee.org/document/10726722/) |
-| [**CAN-AE-Transformer-IDS**](https://github.com/d41sys/CAN-AE-Transformer-IDS) | Packet- and sequence-level in-vehicle intrusion detection using a time-embedded Transformer and autoencoder. [Knowledge-Based Systems paper](https://doi.org/10.1016/j.knosys.2024.112091) |
-| [**ezcross-ems**](https://github.com/d41sys/ezcross-ems) | Energy-management research software for buildings and energy communities, combining forecasting, asset optimisation, and an AI agent. |
-| [**electric-theft-detection**](https://github.com/d41sys/electric-theft-detection) | Experimental modelling and notebook work for electricity-theft detection. |
+| [**A-JEPA**](https://github.com/AnhTLD/A-JEPA) 🔒 | Adaptive Joint-Embedding Predictive Architecture for action-conditioned latent prediction, geometry alignment, calibrated model comparison, and uncertainty-aware planning. |
+| [**MambaViT**](https://github.com/AnhTLD/MambaViT) | Work-in-progress bearing-fault classification experiments using spectrograms and deep neural models. |
+| [**LMMD-DSAN**](https://github.com/AnhTLD/LMMD-DSAN) | Notebook implementation for domain adaptation with LMMD/DSAN and VGG16 features. |
+| [**Spectrogram-Bearing**](https://github.com/AnhTLD/Spectrogram-Bearing) | Bearing-signal preprocessing and spectrogram generation experiments. |
+| [**CNN_LSTM**](https://github.com/AnhTLD/CNN_LSTM) | CNN–LSTM sequence-modelling experiment. |
+| [**Quantum_Machine_Learning_Lib**](https://github.com/AnhTLD/Quantum_Machine_Learning_Lib) | Exploratory quantum machine-learning notebooks for classification and sequence models. |
 
-## AI systems and evaluation
+## AI systems and engineering
 
-| Project | What it explores |
+| Project | Scope |
 | --- | --- |
-| [**minigpt**](https://github.com/d41sys/minigpt) | A small GPT built from first principles, including byte-level BPE, pretraining, SFT, DPO, GRPO, preference learning, and paired evaluation. |
-| [**evalkit**](https://github.com/d41sys/evalkit) | Evaluation runner and benchmark harness designed from first principles. |
-| [**ragkit**](https://github.com/d41sys/ragkit) | Modular RAG pipeline with hybrid retrieval, lexical reranking, and evaluation. |
-| [**safegate**](https://github.com/d41sys/safegate) | Constitutional safety gate with prompt-injection detection, content classification, streaming filtering, and audit traces. |
-| [**DeepTutor**](https://github.com/d41sys/DeepTutor) | Open tutoring system exploring personalised learning, agents, and research-oriented workflows. |
-| [**oh-my-writing**](https://github.com/d41sys/oh-my-writing) | Agent skills for evidence-aware writing, review, editing, and project reporting without invented claims. |
+| [**AI-MULTI-AGENT**](https://github.com/AnhTLD/AI-MULTI-AGENT) 🔒 | Private multi-agent workspace with prompt and banking-domain model experiments. |
+| [**Clearance-AI**](https://github.com/AnhTLD/Clearance-AI) | Vietnam-first legal and licensing copilot with a Next.js frontend, FastAPI backend, retrieval over legal documents, and human review workflows. |
+| [**low_cost**](https://github.com/AnhTLD/low_cost) 🔒 | Private RAG experiments built around PDF processing, retrieval, and answer post-processing. |
+| [**Web-test**](https://github.com/AnhTLD/Web-test) | TypeScript web engineering workspace. |
+| [**ducanh1a2b3c.github.io**](https://github.com/AnhTLD/ducanh1a2b3c.github.io) | Personal website and public project index. |
 
-## Systems engineering
+## How I work
 
-- [**penta**](https://github.com/d41sys/penta) — cross-platform AI red-team workspace.
-- [**weft**](https://github.com/d41sys/weft) — native macOS UI engine driven by HTML-like markup and CSS.
-- [**bate**](https://github.com/d41sys/bate) — local personal bot that runs on the user's own AI subscription.
-- [**vaultkeep**](https://github.com/d41sys/vaultkeep) — local-first password manager for macOS and iPhone.
-- [**CLI-Anything**](https://github.com/d41sys/CLI-Anything) — making software agent-native.
-- [**craft-anything**](https://github.com/d41sys/craft-anything) — understanding and rebuilding software from first principles.
+- State the research question before choosing a metric.
+- Keep exploratory, development, and held-out evidence separate.
+- Prefer executable checks over subjective scoring when possible.
+- Record data provenance, invalid outputs, uncertainty, and limitations.
+- Publish only claims that the repository and paper artifacts can support.
 
-## Principles
+## Local research audit
 
-- Measure the complete task, not only the easiest intermediate step.
-- Prefer executable verification over subjective grading where possible.
-- Freeze development, held-out, and challenge data before model runs.
-- Report invalid outputs, uncertainty, costs, and limitations.
-- Build local-first, inspectable, and reproducible systems.
+The machine also contains private `boardvlm-v3` and `plandx-main` workspaces with paper drafts and benchmark artifacts. I checked them while rebuilding this profile. Their current files are anonymous/private and their repository provenance points to another account, so they are intentionally **not presented here as AnhTLD publications or repos**. They should only be added after the authorship, remote repository, and paper metadata are corrected.
 
 ## Explore
 
-- [All repositories](https://github.com/d41sys?tab=repositories)
-- [Publications and paper artifacts](https://github.com/d41sys?tab=repositories)
+- [All AnhTLD repositories](https://github.com/AnhTLD?tab=repositories)
+- [Personal website](https://github.com/AnhTLD/ducanh1a2b3c.github.io)
 - [LinkedIn](https://linkedin.com/in/tran-a-15b384204)
 
 <details>
-<summary><strong>Earlier projects and learning work</strong></summary>
+<summary><strong>Other account repositories</strong></summary>
 
-[main-personal-website](https://github.com/d41sys/main-personal-website) ·
-[current-sensor-app](https://github.com/d41sys/current-sensor-app) ·
-[flutter-learning](https://github.com/d41sys/flutter-learning) ·
-[leetcode_algo](https://github.com/d41sys/leetcode_algo) ·
-[Network-Programming-Learning](https://github.com/d41sys/Network-Programming-Learning) ·
-[three-js-learning](https://github.com/d41sys/three-js-learning) ·
-[chat-application](https://github.com/d41sys/chat-application) ·
-[youtube-clone-react](https://github.com/d41sys/youtube-clone-react)
+[register](https://github.com/AnhTLD/register) ·
+[MagiskOnWSALocal](https://github.com/AnhTLD/MagiskOnWSALocal) ·
+[TLDA](https://github.com/AnhTLD/TLDA) ·
+[desktop-tutorial](https://github.com/AnhTLD/desktop-tutorial)
 
 </details>
 
 <div align="center">
 <br />
-<sub>Building carefully, measuring honestly, and leaving a trail others can reproduce.</sub>
+<sub>Build carefully, measure honestly, and leave a trail others can reproduce.</sub>
 </div>
